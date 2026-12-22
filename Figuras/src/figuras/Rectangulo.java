@@ -1,32 +1,33 @@
-
 package figuras;
 
 public class Rectangulo {
-    private double longitud;
+
+    private double altura;
     private double anchura;
-    
-    public Rectangulo(){
-        longitud=1;
-        anchura=1;
-    }
-    
-    public void calcularPerimetro(float lado1, float lado2){
-        double perimetro = (lado1*2)+(lado2*2);
-        System.out.println("El perimetro es de: "+perimetro);
-        
-    }
-    
-    public void calcularArea(float lado1, float lado2){
-        double area = lado1*lado2;
-        System.out.println("El area es de: "+area);
+
+    public Rectangulo() {
+        this(1, 1);
     }
 
-    public double getLongitud() {
-        return longitud;
+    public Rectangulo(double altura, double anchura) {
+        this.altura = altura;
+        this.anchura = anchura;
     }
 
-    public void setLongitud(double longitud) {
-        this.longitud = longitud;
+    public double calcularPerimetro() {
+        return 2 * (altura + anchura);
+    }
+
+    public double calcularArea() {
+        return altura * anchura;
+    }
+
+    public double getAltura() {
+        return altura;
+    }
+
+    public void setAltura(double altura) {
+        this.altura = altura;
     }
 
     public double getAnchura() {
@@ -36,6 +37,4 @@ public class Rectangulo {
     public void setAnchura(double anchura) {
         this.anchura = anchura;
     }
-    
-    
 }

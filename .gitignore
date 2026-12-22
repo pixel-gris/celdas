@@ -1,0 +1,5 @@
+# Archivos que NetBeans genera solo
+build/
+dist/
+nbproject/private/
+*.class
